@@ -1,0 +1,58 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f1ea;
+  --surface: #fffcf7;
+  --text: #1e1a16;
+  --muted: #655e55;
+  --line: #e3d9cc;
+  --stack: #1d4f91;
+  --stack-soft: #e5eef9;
+  --micro: #6938b0;
+  --micro-soft: #f2eafb;
+  --task: #b85a16;
+  --task-soft: #fbead8;
+  --webapi: #2f7a58;
+  --webapi-soft: #e4f4ec;
+  --run: #1d7a3a;
+  --run-soft: #e3f6e8;
+  --muted-soft: #eeeae3;
+  --mark: #fff3c4;
+  --mark-line: #c49212;
+  --comment: #4d7330;
+  --ok: #1d7a3a;
+  --loop: #0f7c86;
+  --loop-soft: #e0f3f4;
+  --ok-soft: #e3f6e8;
+  --font: "Noto Sans TC", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+  --radius: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #141311;
+    --surface: #221f1b;
+    --text: #f4efe6;
+    --muted: #b7aea2;
+    --line: #3c352c;
+    --stack: #9ec0f7;
+    --stack-soft: #1b2a40;
+    --micro: #d2c0f8;
+    --micro-soft: #2d2440;
+    --task: #f3bc8a;
+    --task-soft: #3a291b;
+    --webapi: #9ed8bc;
+    --webapi-soft: #1a3328;
+    --run: #9ee0b0;
+    --run-soft: #173224;
+    --muted-soft: #2c2822;
+    --mark: #3f3618;
+    --mark-line: #e2c36a;
+    --comment: #a5c98a;
+    --ok: #9ee0b0;
+    --loop: #7fd6dd;
+    --loop-soft: #15313a;
+    --ok-soft: #173224;
+  }
+}
